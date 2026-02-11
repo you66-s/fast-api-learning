@@ -2,7 +2,7 @@
 from pydantic import BaseModel, Field, EmailStr
 
 
-class UserModel(BaseModel):
+class UserSchema(BaseModel):
     fullname: str = Field(..., min_length=8)
     age: int = Field(..., gt=0)
     email: EmailStr
